@@ -62,7 +62,6 @@ export function NavBarDropDown({ topLevelHref, topLevelLinkText, children }) {
 }
 
 export default function NavBar() {
-  const currentRoute = usePathname();
   return (
     <nav className="navbar navbar-expand-lg">
       <div className="container-fluid">
